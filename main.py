@@ -30,3 +30,4 @@ while True:
 
 print("Total Bill = Rs.", total)
 print("Thank You!")
+print("Thank You!")
